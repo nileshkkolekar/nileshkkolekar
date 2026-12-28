@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Nilesh Kolekar 👋
 
-<!--
-**nileshkkolekar/nileshkkolekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI/ML & GenAI Engineer** building RAG systems, data-driven models, and intelligent automation.
 
-Here are some ideas to get you started:
+I work with Python, LangChain, FastAPI, Docker, and PostgreSQL, and I enjoy turning ideas into practical AI and data projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured projects
+
+| Project | About |
+|---|---|
+| [Atman RAG](https://github.com/nileshkkolekar/ATMAN_CloudRAG) | Source-grounded document Q&A with citations, hybrid retrieval, and refusal checks. |
+| [Math Mentor](https://github.com/nileshkkolekar/Math-Mentor_Langraph) | Multimodal math mentor using a LangGraph pipeline to parse, retrieve, solve, verify, and explain problems. |
+| [Medicinal Leaf Classification](https://github.com/nileshkkolekar/Classifying-Indian-Medicinal-Leaf) | Image classification project for five Indian medicinal plant species. |
+| [Job Market Analytics Dashboard](https://github.com/nileshkkolekar/Data-Domain-Project) | Analytics dashboard exploring trends across 700,000+ job postings with Power BI, Python, and SQL. |
+
+## 🛠️ Tech
+
+`Python` · `LangChain` · `LangGraph` · `RAG` · `FastAPI` · `Docker` · `PostgreSQL` · `SQL` · `Power BI` · `Machine Learning` · `Computer Vision`
+
+## 📫 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/nileshkkolekar/)
+- [GitHub](https://github.com/nileshkkolekar)
+
+---
+
+⭐ Thanks for visiting my profile!
