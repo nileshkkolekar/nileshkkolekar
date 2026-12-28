@@ -1,10 +1,10 @@
-# Hi, I'm Nilesh Kolekar 👋
+# Hi, I'm Nilesh Kolekar 
 
 **AI/ML & GenAI Engineer** building RAG systems, data-driven models, and intelligent automation.
 
 I work with Python, LangChain, FastAPI, Docker, and PostgreSQL, and I enjoy turning ideas into practical AI and data projects.
 
-## 🚀 Featured projects
+##  Featured projects
 
 | Project | About |
 |---|---|
